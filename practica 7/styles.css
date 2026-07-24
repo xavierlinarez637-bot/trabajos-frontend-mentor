@@ -139,9 +139,7 @@ body{
 
 @media (max-width: 800px) {
 
-    .container{
-       padding-bottom: 100px;
-    }
+   
 
     .div__1{
        width: 300px;
